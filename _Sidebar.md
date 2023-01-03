@@ -1,3 +1,3 @@
-[Home](https://github.com/eGuardianDev/GRVR/wiki)
+### [Home](https://github.com/eGuardianDev/GRVR/wiki)
 
-[Hardware](https://github.com/eGuardianDev/GRVR/wiki/Hardware)
+### [Hardware](https://github.com/eGuardianDev/GRVR/wiki/Hardware)
